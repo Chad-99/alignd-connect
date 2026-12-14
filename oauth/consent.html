@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self'; connect-src https://qcmjepgpojbffezxdrfc.supabase.co; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<title>ALIGND · Connect</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <div class="mark">A</div>
+  <h1>ALIGND</h1>
+
+  <section id="signin" hidden>
+    <form id="signin-form">
+      <input id="email" type="email" autocomplete="email" placeholder="Email" required>
+      <input id="password" type="password" autocomplete="current-password" placeholder="Password" required>
+      <button type="submit">Sign in</button>
+    </form>
+  </section>
+
+  <section id="consent" hidden>
+    <p class="lead"><strong id="client"></strong> wants to read your ALIGND training.</p>
+    <p class="who">Signed in as <span id="who"></span></p>
+    <p class="dest">Sends you back to <strong id="host"></strong></p>
+    <p id="warn" class="warn" hidden>This isn't claude.ai. Only allow it if you started this yourself.</p>
+    <div class="row">
+      <button id="deny" class="ghost">Deny</button>
+      <button id="allow">Allow</button>
+    </div>
+    <button id="switch" class="link">Not you?</button>
+  </section>
+
+  <p id="status" role="status"></p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.107.0/dist/umd/supabase.js" integrity="sha384-CQbEv3UOeYwlaBLdPF5KqEagCP39Q1KpvJC6Gwa3UGjZAwMvpA+0TFxSSnrgb4MX" crossorigin="anonymous"></script>
+<script src="../consent.js"></script>
+</body>
+</html>
